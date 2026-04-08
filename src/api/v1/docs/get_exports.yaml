@@ -1,0 +1,26 @@
+Lấy danh sách lịch sử xuất khẩu của hệ thống ERP
+---
+tags:
+  - Production
+responses:
+  200:
+    description: Trả về mảng các bản ghi xuất khẩu thành công
+    schema:
+      type: array
+      items:
+        properties:
+          _id:
+            type: string
+            example: "65f1a..."
+          ProductCode:
+            type: string
+            example: "P001"
+          Quantity:
+            type: integer
+            example: 250
+          Year:
+            type: integer
+            example: 2024
+          Status:
+            type: string
+            example: "Completed"
