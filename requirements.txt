@@ -1,5 +1,8 @@
 flask
+pyodbc
 pymongo
 geocoder
 dependency_injector
 flasgger
+pandas
+openpyxl

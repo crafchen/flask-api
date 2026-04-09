@@ -11,6 +11,20 @@ class Config:
     
     DEBUG = os.getenv("DEBUG", "True") == "True"
 
+    SQL_SERVER = os.getenv("SQL_SERVER", "192.168.1.87")
+    SQL_DB = os.getenv("SQL_DB", "PARKERP_BSDU")
+    SQL_USER = os.getenv("SQL_USER", "sa")
+    SQL_PWD = os.getenv("SQL_PWD", "123456")
+
+    # Chuỗi kết nối ODBC
+    CONN_STR = (
+        f"DRIVER={{ODBC Driver 17 for SQL Server}};"
+        f"SERVER={SQL_SERVER};"
+        f"DATABASE={SQL_DB};"
+        f"UID={SQL_USER};"
+        f"PWD={SQL_PWD}"
+    )
+
     SWAGGER = {
         'title': 'ERP Production API',
         'uiversion': 3,
